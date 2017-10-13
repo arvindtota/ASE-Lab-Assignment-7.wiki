@@ -54,4 +54,4 @@
 
 ### Thank you for reading my wiki page for Assignment 7
 
-### Keep Smiiling, Have a great day ahead :)
+### Keep Smiling, Have a great day ahead :)
