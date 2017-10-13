@@ -22,13 +22,13 @@
 ### User can select either the News feed API or the weather API.
 
 ## News feed API:
-### The below images shows the  News feed API:
+### The below images shows the  News feed API, which displays the trending news for a particular category selected:
 ![](https://github.com/arvindtota/ASE-Lab-Assignment-7/blob/master/Documentation/nf1.PNG)
 ![](https://github.com/arvindtota/ASE-Lab-Assignment-7/blob/master/Documentation/nfabout.PNG)
 ![](https://github.com/arvindtota/ASE-Lab-Assignment-7/blob/master/Documentation/nfset.PNG)
 
 ## Weather API:
-### The below images shows the Weather API:
+### The below images shows the Weather API, which displays the weather of a selected region:
 ![](https://github.com/arvindtota/ASE-Lab-Assignment-7/blob/master/Documentation/weahome.PNG)
 ![](https://github.com/arvindtota/ASE-Lab-Assignment-7/blob/master/Documentation/weaabout.PNG)
 ![](https://github.com/arvindtota/ASE-Lab-Assignment-7/blob/master/Documentation/weaset.PNG)
